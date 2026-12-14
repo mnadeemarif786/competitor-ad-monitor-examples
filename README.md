@@ -63,6 +63,7 @@ More: [examples/api](examples/api/README.md) (curl, CSV export, all networks).
 **Python:** [examples/python](examples/python) (apify-client 3.x)
 
 - `export_google_ads.py nike.com adidas.com` writes the Google ads of both domains to CSV.
+- `export_facebook_ads.py Shopify Canva` writes the Facebook and Instagram ads of both brands to CSV and prints each brand's longest-running ads.
 - `weekly_change_feed.py` prints what HubSpot and Salesforce changed on Facebook, Google and LinkedIn since the last run.
 
 **Node.js:** [examples/node/facebook_ads.mjs](examples/node/facebook_ads.mjs) lists a brand's longest-running Facebook and Instagram ads.
@@ -112,7 +113,7 @@ Meta's Ad Library API needs identity confirmation and a developer app, and outsi
 No. Only public ad library data is read, and no personal data.
 
 **Can I see competitors' ad spend and targeting?**
-The libraries show impressions ranges for ads shown in the EU (Google and LinkedIn) and for political ads. Spend and targeting of ordinary commercial ads are not public, so no tool can read them from the libraries.
+The libraries show impressions ranges for ads shown in the EU (Google and LinkedIn) and for political ads. For ads shown in the EU, LinkedIn also lists part of the targeting (languages, locations and which audience categories were used), and the LinkedIn Actor returns it in `targeting`. Spend of ordinary commercial ads is not public, so no tool can read it from the libraries.
 
 **How do I find a competitor's best ads?**
 Sort by `daysRunning`. Ads that keep running for months are usually the ones that pay off. See the [longest-running Facebook ads](https://apify.com/muhammadnadeemarif/meta-ad-library-monitor/examples/longest-running-facebook-ads) example.
