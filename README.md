@@ -18,6 +18,14 @@ This repo has code examples, sample output and ready-made use cases for four [Ap
 | [Google Ads Transparency Center Scraper & Monitor](https://apify.com/muhammadnadeemarif/google-ads-transparency-monitor) | Google Ads Transparency Center | ads by domain: text ad copy, images, videos, countries, EU impressions |
 | [LinkedIn Ad Library Scraper & Monitor](https://apify.com/muhammadnadeemarif/linkedin-ad-library-monitor) | LinkedIn Ad Library | B2B ads by company: copy, format, CTA, impressions by country (EU) |
 
+## Video tutorials
+
+Step-by-step walkthroughs in the Apify Console, no code needed:
+
+- [How to Track Competitor Ads on Meta, Google & LinkedIn (No Code)](https://youtu.be/crykpOZPrAk)
+- [Facebook Ad Library Scraper: Export Any Brand's Ads (No Code)](https://youtu.be/FXR98ZpOnwk)
+- More on the [Arfinity Nexus YouTube channel](https://www.youtube.com/@ArfinityNexus)
+
 ## What you get for each ad
 
 `competitor`, `network`, `changeStatus` (NEW, CHANGED, UNCHANGED, STOPPED), `isActive`, `advertiserName`, `format`, `headline`, `bodyText`, `ctaText`, `landingUrl`, `displayUrl`, `imageUrls`, `videoUrls`, `platforms`, `regions`, `startDate`, `lastShownDate`, `daysRunning`, `impressions`, `variantsCount`, `adUrl`.
@@ -124,6 +132,7 @@ Google keeps some text ads only as an image of the ad. Those rows have the image
 ## Links
 
 - [All 20 ready-made examples](USE-CASES.md)
+- [Video tutorials on YouTube](https://www.youtube.com/@ArfinityNexus)
 - [Author on Apify](https://apify.com/muhammadnadeemarif)
 - Questions and feature requests: the Issues tab of each Actor in Apify Store, or this repo's issues.
 
