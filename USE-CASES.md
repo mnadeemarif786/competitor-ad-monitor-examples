@@ -41,3 +41,13 @@ Each link opens a ready-made, tested task in Apify Store with the input filled i
 | [LinkedIn Ad Library API alternative: export ads](https://apify.com/muhammadnadeemarif/linkedin-ad-library-monitor/examples/linkedin-ad-library-api-export) | Export LinkedIn Ad Library ads as JSON, CSV or Excel through the Apify API: copy, creatives, landing pages, run dates and impressions. No LinkedIn login. |
 | [Get a competitor's LinkedIn ad impressions in the EU](https://apify.com/muhammadnadeemarif/linkedin-ad-library-monitor/examples/linkedin-ads-eu-impressions) | Get a competitor's LinkedIn ad impressions in the EU from the LinkedIn Ad Library: impressions ranges and country split, plus copy and run dates. |
 | [Find B2B LinkedIn ad examples from top brands](https://apify.com/muhammadnadeemarif/linkedin-ad-library-monitor/examples/b2b-linkedin-ad-examples) | Find B2B LinkedIn ad examples from top brands in the LinkedIn Ad Library: images, videos, carousels, headlines and CTAs. A ready swipe file, no login. |
+
+## Bing ads (Microsoft Ad Library)
+
+| Use case | What you get |
+|---|---|
+| [See which Bing ads a competitor runs](https://apify.com/muhammadnadeemarif/microsoft-ad-library-monitor/examples/see-competitor-bing-ads) | See which Bing ads a competitor runs, from the Microsoft Ad Library: ad copy, landing pages, run dates, impressions and countries. No login or API key. |
+| [Monitor competitor Bing ads every week](https://apify.com/muhammadnadeemarif/microsoft-ad-library-monitor/examples/monitor-competitor-bing-ads-weekly) | Monitor competitor Bing ads every week from the Microsoft Ad Library. Get new, changed and stopped ads flagged, with an optional Slack digest. No login. |
+| [Export Microsoft Ad Library data to CSV, Excel or JSON](https://apify.com/muhammadnadeemarif/microsoft-ad-library-monitor/examples/microsoft-ad-library-export) | Export Microsoft (Bing) Ad Library data to CSV, Excel or JSON: ad text, landing pages, dates, impressions, countries and targeting. Ready for your API. |
+| [Bing ad impressions and country split for any brand](https://apify.com/muhammadnadeemarif/microsoft-ad-library-monitor/examples/bing-ads-impressions-by-country) | See Bing ad impressions and the country split for any brand from the Microsoft Ad Library, plus targeting and run dates, for every EU/EEA market. |
+| [Bing ad examples from big retail brands](https://apify.com/muhammadnadeemarif/microsoft-ad-library-monitor/examples/bing-ad-examples-retail) | Find Bing ad examples from big retail brands in the Microsoft Ad Library: headlines, ad text, images and landing pages. A ready swipe file, no login needed. |
